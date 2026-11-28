@@ -21,7 +21,7 @@
 
 Desarrollador Full Stack con experiencia formal en backend construyendo y manteniendo APIs REST con **NestJS**, **Java Spring Boot** y **SQL Server** para la operación empresarial, complementada con **4 años** desarrollando aplicaciones web modernas con **React**, **Next.js** y **TypeScript**.
 
-Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizadas** (+280 pruebas unitarias y de integración en proyectos públicos), apoyándome en flujos de desarrollo asistido por agentes de IA (**Antigravity** y **Microsoft Copilot**) como acelerador de calidad, refactorización y cobertura de pruebas.
+Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizadas** (+315 pruebas unitarias y de integración en proyectos públicos), apoyándome en flujos de desarrollo asistido por agentes de IA (**Antigravity** y **Microsoft Copilot**) como acelerador de calidad, refactorización y cobertura de pruebas.
 
 ---
 
@@ -42,9 +42,9 @@ Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizad
 - **Frontend:** [Repositorio](https://github.com/RubDev476/RE-Cars) · [Demo en vivo](https://re-cars.vercel.app/)  
   `Next.js 16` · `React 19` · `TypeScript` · `Sass` · `Swiper 12` · `ESLint 9` · `Vitest 4`  
   Catálogo interactivo con diseño oscuro responsivo, filtrado multi-criterio sincronizado en `URLSearchParams`, búsqueda `AND`, ordenamiento inmutable, capa de servicio desacoplada lista para API REST y **13 suites / 89 pruebas automatizadas**.
-- **API Backend *(en desarrollo)*:** [Repositorio](https://github.com/RubDev476/NextRide-API)  
-  `Java` · `Spring Boot` · `Spring Data JPA` · `MySQL` · `Bucket4j` · `Swagger / OpenAPI`  
-  API REST en capas con proyecciones DTO en JPQL, documentación OpenAPI/Swagger, validación por API Key y rate limiting por IP con Bucket4j.
+- **Backend & Panel Admin:** [Repositorio](https://github.com/RubDev476/NextRide-API)  
+  `Java 25` · `Spring Boot 4` · `Spring Security` · `Thymeleaf` · `Flyway` · `MySQL 8` · `Bucket4j + Caffeine` · `Cloudinary` · `Docker` · `JUnit 5`  
+  Backend *Package-by-Feature* dockerizado con **API REST stateless** (API Key en tiempo constante, rate limiting con Bucket4j + Caffeine, `ApiResponse<T>` unificado, OpenAPI/Swagger) y **panel administrativo SSR en Thymeleaf** con **RBAC de 3 niveles** (`SUPER_ADMIN`, `ADMIN`, `EMPLOYEE`), paginación en servidor, migraciones **Flyway**, subida de imágenes a **Cloudinary** (con fallback automático) y **5 suites / 33 pruebas** (JUnit 5, Mockito, MockMvc).
 
 ### 2. Next Loot — Marketplace Peer-to-Peer de Hardware y Gaming
 - [Repositorio](https://github.com/RubDev476/General-services) · [Demo en vivo](https://g-services.vercel.app/)  
@@ -69,10 +69,10 @@ Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizad
 |---|---|
 | **Lenguajes** | TypeScript, JavaScript (ES6+), Java, SQL |
 | **Frontend** | React, Next.js (App Router), Tailwind CSS, Sass, Material UI, Styled Components, Redux Toolkit, Zustand, Vite, React Hook Form, Zod |
-| **Backend & APIs** | Node.js, NestJS, Express, Java Spring Boot, JDBC Template, Spring Data JPA, REST APIs, DTOs, JWT, Swagger / OpenAPI |
-| **Bases de Datos** | SQL Server (Stored Procedures, Views, CTEs, transacciones ACID), MySQL |
-| **Testing & Calidad** | Vitest, Jest, React Testing Library, JUnit, Mockito, ESLint, SOLID, Clean Code | KISS | DRY
-| **Herramientas & Flujo IA** | Git, GitHub, Docker, Vercel, Postman, Figma, desarrollo asistido por IA (Antigravity, Microsoft Copilot) |
+| **Backend & APIs** | Node.js, NestJS, Express, Java Spring Boot, Spring Security (RBAC), Thymeleaf, JDBC Template, Spring Data JPA, REST APIs, DTOs, JWT, Swagger / OpenAPI |
+| **Bases de Datos** | SQL Server (Stored Procedures, Views, CTEs, transacciones ACID), MySQL, Flyway |
+| **Testing & Calidad** | JUnit 5, Mockito, MockMvc, Vitest, Jest, React Testing Library, ESLint, SOLID, Clean Code, KISS, DRY |
+| **Herramientas & Flujo IA** | Git, GitHub, Docker & Compose, Cloudinary, Vercel, Postman, Figma, desarrollo asistido por IA (Antigravity, Microsoft Copilot) |
 
 ---
 
