@@ -21,7 +21,7 @@
 
 Desarrollador Full Stack con experiencia formal en backend construyendo y manteniendo APIs REST con **NestJS**, **Java Spring Boot** y **SQL Server** para la operación empresarial, complementada con **4 años** desarrollando aplicaciones web modernas con **React**, **Next.js** y **TypeScript**.
 
-Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizadas** (+315 pruebas unitarias y de integración en proyectos públicos), apoyándome en flujos de desarrollo asistido por agentes de IA (**Antigravity** y **Microsoft Copilot**) como acelerador de calidad, refactorización y cobertura de pruebas.
+Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizadas** (+425 pruebas unitarias y de integración en proyectos públicos), apoyándome en flujos de desarrollo asistido por agentes de IA (**Antigravity** y **Microsoft Copilot**) como acelerador de calidad, refactorización y cobertura de pruebas.
 
 ---
 
@@ -38,18 +38,21 @@ Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizad
 
 ## 🚀 Proyectos Destacados
 
-### 1. Next Ride — Plataforma de Autos Seminuevos *(Full Stack)*
+### 1. Next Loot — Marketplace Peer-to-Peer de Hardware y Gaming *(Full Stack)*
+- **Frontend:** [Repositorio](https://github.com/RubDev476/General-services) · [Demo en vivo](https://g-services.vercel.app/)  
+  `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Redux Toolkit` · `Server Actions` · `React Hook Form` · `ESLint 9` · `Vitest`  
+  Marketplace desplegado en Vercel con rutas públicas y privadas (publicación y edición de productos y perfil), manejo de imágenes, estado global tipado y **64 pruebas automatizadas**.
+- **Backend REST API:** [Repositorio](https://github.com/RubDev476/Next-Loot-API)  
+  `Java 25` · `Spring Boot 4` · `Hexagonal + DDD` · `OAuth 2.0` · `JWT + Refresh` · `PostgreSQL 16` · `Flyway` · `OWASP` · `Prometheus` · `Docker`  
+  Backend modular en **Arquitectura Hexagonal + DDD Táctico** (verificado con *Architectural Fitness Test*) dockerizado con **OAuth 2.0 (Google) stateless**, **JWT `HS256` + Refresh Token rotativo** con detección de reuso, controles **OWASP API Security Top 10** (BOLA/IDOR, Magic Bytes, Rate Limiting con Bucket4j + Caffeine, cabeceras de seguridad), bloqueo optimista (`@Version`), idempotencia (`Idempotency-Key`), **Soft Delete**, Cloudinary con fallback, observabilidad (**Actuator + Prometheus + `X-Request-Id`**) y **24 suites / 110 pruebas** (JUnit 5, Mockito, MockMvc).
+
+  ### 2. Next Ride — Plataforma de Autos Seminuevos *(Full Stack)*
 - **Frontend:** [Repositorio](https://github.com/RubDev476/RE-Cars) · [Demo en vivo](https://re-cars.vercel.app/)  
   `Next.js 16` · `React 19` · `TypeScript` · `Sass` · `Swiper 12` · `ESLint 9` · `Vitest 4`  
   Catálogo interactivo con diseño oscuro responsivo, filtrado multi-criterio sincronizado en `URLSearchParams`, búsqueda `AND`, ordenamiento inmutable, capa de servicio desacoplada lista para API REST y **13 suites / 89 pruebas automatizadas**.
 - **Backend & Panel Admin:** [Repositorio](https://github.com/RubDev476/NextRide-API)  
   `Java 25` · `Spring Boot 4` · `Spring Security` · `Thymeleaf` · `Flyway` · `MySQL 8` · `Bucket4j + Caffeine` · `Cloudinary` · `Docker` · `JUnit 5`  
   Backend *Package-by-Feature* dockerizado con **API REST stateless** (API Key en tiempo constante, rate limiting con Bucket4j + Caffeine, `ApiResponse<T>` unificado, OpenAPI/Swagger) y **panel administrativo SSR en Thymeleaf** con **RBAC de 3 niveles** (`SUPER_ADMIN`, `ADMIN`, `EMPLOYEE`), paginación en servidor, migraciones **Flyway**, subida de imágenes a **Cloudinary** (con fallback automático) y **5 suites / 33 pruebas** (JUnit 5, Mockito, MockMvc).
-
-### 2. Next Loot — Marketplace Peer-to-Peer de Hardware y Gaming
-- [Repositorio](https://github.com/RubDev476/General-services) · [Demo en vivo](https://g-services.vercel.app/)  
-  `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Redux Toolkit` · `Server Actions` · `React Hook Form` · `ESLint 9` · `Vitest`  
-  Marketplace desplegado en Vercel con rutas públicas y privadas (publicación y edición de productos y perfil), manejo de imágenes, estado global tipado y **64 pruebas automatizadas**.
 
 ### 3. Good Recipes — Plataforma de Recetas Culinarias y Coctelería
 - [Repositorio](https://github.com/RubDev476/Good-recipes) · [Demo en vivo](https://good-recipes-vert.vercel.app/)  
@@ -69,10 +72,10 @@ Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizad
 |---|---|
 | **Lenguajes** | TypeScript, JavaScript (ES6+), Java, SQL |
 | **Frontend** | React, Next.js (App Router), Tailwind CSS, Sass, Material UI, Styled Components, Redux Toolkit, Zustand, Vite, React Hook Form, Zod |
-| **Backend & APIs** | Node.js, NestJS, Express, Java Spring Boot, Spring Security (RBAC), Thymeleaf, JDBC Template, Spring Data JPA, REST APIs, DTOs, JWT, Swagger / OpenAPI |
-| **Bases de Datos** | SQL Server (Stored Procedures, Views, CTEs, transacciones ACID), MySQL, Flyway |
+| **Backend & APIs** | Node.js, NestJS, Express, Java Spring Boot, Spring Security (OAuth 2.0, JWT, RBAC), OWASP, Arquitectura Hexagonal, DDD, Thymeleaf, JDBC Template, Spring Data JPA, REST APIs, Swagger / OpenAPI |
+| **Bases de Datos** | SQL Server (Stored Procedures, Views, CTEs, transacciones ACID), PostgreSQL, MySQL, Flyway |
 | **Testing & Calidad** | JUnit 5, Mockito, MockMvc, Vitest, Jest, React Testing Library, ESLint, SOLID, Clean Code, KISS, DRY |
-| **Herramientas & Flujo IA** | Git, GitHub, Docker & Compose, Cloudinary, Vercel, Postman, Figma, desarrollo asistido por IA (Antigravity, Microsoft Copilot) |
+| **Herramientas & Flujo IA** | Git, GitHub, Docker & Compose, Actuator / Prometheus, Cloudinary, Vercel, Postman, Figma, desarrollo asistido por IA (Antigravity, Microsoft Copilot) |
 
 ---
 
