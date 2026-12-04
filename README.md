@@ -46,7 +46,7 @@ Enfocado en **arquitectura limpia**, **tipado estricto** y **pruebas automatizad
   `Java 25` · `Spring Boot 4` · `Hexagonal + DDD` · `OAuth 2.0` · `JWT + Refresh` · `PostgreSQL 16` · `Flyway` · `OWASP` · `Prometheus` · `Docker`  
   Backend modular en **Arquitectura Hexagonal + DDD Táctico** (verificado con *Architectural Fitness Test*) dockerizado con **OAuth 2.0 (Google) stateless**, **JWT `HS256` + Refresh Token rotativo** con detección de reuso, controles **OWASP API Security Top 10** (BOLA/IDOR, Magic Bytes, Rate Limiting con Bucket4j + Caffeine, cabeceras de seguridad), bloqueo optimista (`@Version`), idempotencia (`Idempotency-Key`), **Soft Delete**, Cloudinary con fallback, observabilidad (**Actuator + Prometheus + `X-Request-Id`**) y **24 suites / 110 pruebas** (JUnit 5, Mockito, MockMvc).
 
-  ### 2. Next Ride — Plataforma de Autos Seminuevos *(Full Stack)*
+### 2. Next Ride — Plataforma de Autos Seminuevos *(Full Stack)*
 - **Frontend:** [Repositorio](https://github.com/RubDev476/RE-Cars) · [Demo en vivo](https://re-cars.vercel.app/)  
   `Next.js 16` · `React 19` · `TypeScript` · `Sass` · `Swiper 12` · `ESLint 9` · `Vitest 4`  
   Catálogo interactivo con diseño oscuro responsivo, filtrado multi-criterio sincronizado en `URLSearchParams`, búsqueda `AND`, ordenamiento inmutable, capa de servicio desacoplada lista para API REST y **13 suites / 89 pruebas automatizadas**.
